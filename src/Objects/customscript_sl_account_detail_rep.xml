@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_sl_account_detail_rep">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>Accounts Detail Report</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/accountDetailReport/SL_account_detail_report.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_sl_account_detail_rep">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole></audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>Accounts Detail Report</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>
