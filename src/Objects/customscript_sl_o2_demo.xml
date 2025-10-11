@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_sl_o2_demo">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SL_oauth2_demo</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/oauth2_rl/SL_oauth2_demo.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_sl_o2_demo">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole></audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>SL_oauth2_demo</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>
